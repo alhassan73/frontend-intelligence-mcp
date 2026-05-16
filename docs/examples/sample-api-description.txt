@@ -1,0 +1,19 @@
+﻿# Order Management API v2.0
+
+## Endpoints
+
+GET /api/orders - List all orders with pagination
+POST /api/orders - Create a new order (requires auth bearer token)
+GET /api/orders/{id} - Get a single order by ID
+PATCH /api/orders/{id} - Update order status (admin only, protected)
+DELETE /api/orders/{id} - Cancel an order (auth required)
+
+GET /api/products - Browse product catalog
+GET /api/products/{id} - Get product details
+
+POST /api/customers/register - Register new customer account
+
+## Request Fields for POST /api/orders
+- lineItems (array) - list of products and quantities
+- shippingAddressId (string) - selected address
+- paymentMethodId (string) - payment token

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "frontend-intelligence": {
+      "command": "node",
+      "args": ["./dist/index.js"],
+      "description": "Frontend Intelligence MCP — Engineering governance system for frontend architecture validation"
+    }
+  }
+}

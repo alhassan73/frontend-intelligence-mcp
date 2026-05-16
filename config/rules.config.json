@@ -1,0 +1,26 @@
+{
+  "business": {
+    "minEntityDescriptionLength": 10,
+    "requireAcceptanceCriteria": true,
+    "requireFlowSteps": true,
+    "requireCriticalRules": true
+  },
+  "api": {
+    "requireRequestBodySchema": true,
+    "requireResponseSchema": true,
+    "requireAuthOnMutations": true,
+    "requireErrorResponses": true,
+    "pathCasingStyle": "kebab-case"
+  },
+  "design": {
+    "allowHardcodedColors": false,
+    "allowHardcodedSpacing": false,
+    "maxInlineStyles": 0
+  },
+  "codebase": {
+    "maxComponentLines": 300,
+    "maxHooksPerComponent": 10,
+    "requireTypedProps": true,
+    "requireDataFetchingHooks": true
+  }
+}

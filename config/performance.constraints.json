@@ -1,0 +1,25 @@
+{
+  "scanning": {
+    "maxFilesPerBatch": 50,
+    "maxConcurrentParsers": 4,
+    "timeoutMs": 30000,
+    "skipPatterns": [
+      "**/node_modules/**",
+      "**/.next/**",
+      "**/dist/**",
+      "**/*.test.*",
+      "**/*.spec.*",
+      "**/*.d.ts"
+    ]
+  },
+  "cache": {
+    "enabled": true,
+    "ttlMinutes": 60,
+    "location": "./.mcp/cache"
+  },
+  "reporting": {
+    "maxGapsPerReport": 100,
+    "includeCodeExamples": true,
+    "severityThreshold": "low"
+  }
+}
